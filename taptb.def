@@ -1,0 +1,4 @@
+LIBRARY taptb
+EXPORTS
+    DllGetClassObject PRIVATE
+    DllCanUnloadNow PRIVATE
